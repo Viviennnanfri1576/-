@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Регистрация — Книжный онлайн магазин</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Книжный онлайн магазин</h1>
+  <nav>
+    <a href="Главная.html">Главная</a>
+    <a href="корзина.html">Корзина</a>
+    <a href="вход.html">Авторизация</a>
+    <a href="регистрация.html">Регистрация</a>
+  </nav>
+</header>
+<main>
+  <h2>Регистрация</h2>
+  <form onsubmit="return doRegister(this)">
+    <input type="text" name="name" placeholder="Ваше имя" required>
+    <input type="email" name="email" placeholder="Электронная почта" required>
+    <input type="password" name="password" placeholder="Пароль (минимум 6 символов)" required minlength="6">
+    <button type="submit">Зарегистрироваться</button>
+    <p class="msg" id="register-msg"></p>
+    <p>Уже есть аккаунт? <a href="вход.html">Войдите</a></p>
+  </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

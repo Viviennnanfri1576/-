@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Джейн Эйр — Книжный онлайн магазин</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Книжный онлайн магазин</h1>
+  <nav>
+    <a href="Главная.html">Каталог</a>
+    <a href="корзина.html">Корзина</a>
+    <a href="вход.html">Авторизация</a>
+    <a href="регистрация.html">Регистрация</a>
+  </nav>
+</header>
+<main>
+  <div class="book">
+    <img src="https://content.img-gorod.ru/pim/products/images/3e/41/019d75be-02d2-7406-8c2e-c10b569f3e41.jpg?width=1216&height=1752">
+    <p>Автор: Шарлотта Бронте</p>
+    <p><b>Название книги: "Джейн Эйр"</b></p>
+    <p class="price">Цена книги: 450 руб</p>
+    <p class="description">"Джейн Эйр" — роман Шарлотты Бронте о сироте, которая прошла через суровый приют Лоувуд, стала гувернанткой в загадочном поместье Торнфилд и встретила там мистера Рочестера. История о независимости, достоинстве и любви, не уступающей самым тёмным тайнам старого дома.</p>
+    <p>Год издания: 1847 | Жанр: роман, готическая проза</p>
+    <div class="buttons">
+      <a class="link-button" href="Главная.html"><button>Назад в каталог</button></a>
+      <button onclick="addToCart('Джейн Эйр', 450)">Добавить в корзину</button>
+    </div>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

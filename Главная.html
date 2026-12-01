@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta charset="UTF-8">
+  <title>Книжный онлайн магазин</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="hamburger" onclick="toggleMenu()">
+    &#9776;
+</div>
+  <h1>Книжный онлайн магазин</h1>
+  <nav>
+    <a href="Главная.html">Каталог</a>
+    <a href="корзина.html">Корзина</a>
+    <a href="вход.html">Авторизация</a>
+    <a href="регистрация.html">Регистрация</a>
+  </nav>
+</header>
+<main>
+  <div class="book">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREmDDxfZ3BFDZZstJ9401PD1KKaSO8txnhVyvO7DQnYA&amp;s=10" alt="Грозовой перевал">
+    <p>Автор: Эмили Бронте</p>
+    <p><b>Название книги: "Грозовой перевал"</b></p>
+    <p class="price">Цена книги: 500 руб</p>
+    <div class="buttons">
+      <a class="link-button" href="книга1.html"><button>Просмотр</button></a>
+      <button onclick="addToCart('Грозовой перевал', 500)">Добавить в корзину</button>
+    </div>
+  </div>
+
+  <div class="book">
+    <img src="https://content.img-gorod.ru/pim/products/images/7b/6e/019d6bbb-c18c-7b61-92f0-7b211a827b6e.jpg?width=1080&amp;height=1170" alt="Гордость и предубеждение">
+    <p>Автор: Джейн Остин</p>
+    <p><b>Название книги: "Гордость и предубеждение"</b></p>
+    <p class="price">Цена книги: 400 руб</p>
+    <div class="buttons">
+      <a class="link-button" href="книга2.html"><button>Просмотр</button></a>
+      <button onclick="addToCart('Гордость и предубеждение', 400)">Добавить в корзину</button>
+    </div>
+  </div>
+
+  <div class="book">
+    <img src="https://content.img-gorod.ru/pim/products/images/3e/41/019d75be-02d2-7406-8c2e-c10b569f3e41.jpg?width=1216&height=1752">
+    <p>Автор: Шарлотта Бронте</p>
+    <p><b>Название книги: "Джейн Эйр"</b></p>
+    <p class="price">Цена книги: 450 руб</p>
+    <div class="buttons">
+      <a class="link-button" href="книга3.html"><button>Просмотр</button></a>
+      <button onclick="addToCart('Джейн Эйр', 450)">Добавить в корзину</button>
+    </div>
+  </div>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="cart.html">Корзина</a></li>
+        <li><a href="favorites.html">Избранное</a></li>
+        <li><a href="login.html">Вход</a></li>
+    </ul>
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
